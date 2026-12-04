@@ -159,3 +159,9 @@ from = "/blog-sanitizer-concentration-dish-pit-checks.html"
 to = "/blog-sanitizer-concentration-dish-pit-checks"
 status = 301
 force = true
+
+[[redirects]]
+from = "/blog-thermometer-calibration-cooking-temperatures.html"
+to = "/blog-thermometer-calibration-cooking-temperatures"
+status = 301
+force = true
