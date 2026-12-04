@@ -153,3 +153,9 @@ from = "/blog-jalapeno-salmonella-outbreak-receiving-lessons.html"
 to = "/blog-jalapeno-salmonella-outbreak-receiving-lessons"
 status = 301
 force = true
+
+[[redirects]]
+from = "/blog-sanitizer-concentration-dish-pit-checks.html"
+to = "/blog-sanitizer-concentration-dish-pit-checks"
+status = 301
+force = true
