@@ -159,3 +159,9 @@ from = "/blog-sanitizer-concentration-dish-pit-checks.html"
 to = "/blog-sanitizer-concentration-dish-pit-checks"
 status = 301
 force = true
+
+[[redirects]]
+from = "/blog-receiving-dock-delivery-rush-near-miss.html"
+to = "/blog-receiving-dock-delivery-rush-near-miss"
+status = 301
+force = true
