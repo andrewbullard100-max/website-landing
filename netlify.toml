@@ -165,3 +165,177 @@ from = "/blog-receiving-dock-delivery-rush-near-miss.html"
 to = "/blog-receiving-dock-delivery-rush-near-miss"
 status = 301
 force = true
+
+[[redirects]]
+from = "/states-tennessee.html"
+to = "/states-tennessee"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solutions-senior-living.html"
+to = "/solutions-senior-living"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solutions-k12.html"
+to = "/solutions-k12"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-raw-milk-cheese-recall-kitchen-lesson.html"
+to = "/blog-raw-milk-cheese-recall-kitchen-lesson"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-preventing-allergen-cross-contact-in-your-kitchen.html"
+to = "/blog-preventing-allergen-cross-contact-in-your-kitchen"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-thermometer-calibration-cooking-temperatures.html"
+to = "/blog-thermometer-calibration-cooking-temperatures"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-receiving-storage-food-safety-checkpoint.html"
+to = "/blog-receiving-storage-food-safety-checkpoint"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-cleaning-vs-sanitizing-difference.html"
+to = "/blog-cleaning-vs-sanitizing-difference"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-sanitizer-concentration-dish-pit-mistakes.html"
+to = "/blog-sanitizer-concentration-dish-pit-mistakes"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-kayem-foods-recall-cold-chain-monitoring.html"
+to = "/blog-kayem-foods-recall-cold-chain-monitoring"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-cleaning-sanitizing-two-different-jobs.html"
+to = "/blog-cleaning-sanitizing-two-different-jobs"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-time-temperature-abuse-danger-zone-rules.html"
+to = "/blog-time-temperature-abuse-danger-zone-rules"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-cleaning-vs-sanitizing-mistake.html"
+to = "/blog-cleaning-vs-sanitizing-mistake"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-employee-illness-reporting-big-six-pathogens.html"
+to = "/blog-employee-illness-reporting-big-six-pathogens"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-employee-illness-reporting-personal-hygiene.html"
+to = "/blog-employee-illness-reporting-personal-hygiene"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-employee-hygiene-handwashing-ill-worker-policy.html"
+to = "/blog-employee-hygiene-handwashing-ill-worker-policy"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-vienna-sausage-recall-response-lessons.html"
+to = "/blog-vienna-sausage-recall-response-lessons"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-date-marking-fifo-rotation-failures.html"
+to = "/blog-date-marking-fifo-rotation-failures"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-handwashing-personal-hygiene-food-safety-basics.html"
+to = "/blog-handwashing-personal-hygiene-food-safety-basics"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-receiving-dock-leaking-delivery-near-miss.html"
+to = "/blog-receiving-dock-leaking-delivery-near-miss"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-receiving-dock-bad-delivery-near-miss.html"
+to = "/blog-receiving-dock-bad-delivery-near-miss"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-employee-illness-policy-short-staffed-shift.html"
+to = "/blog-employee-illness-policy-short-staffed-shift"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-fifo-date-labeling-shelf-life-storage.html"
+to = "/blog-fifo-date-labeling-shelf-life-storage"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-cleaning-vs-sanitizing-three-compartment-sink.html"
+to = "/blog-cleaning-vs-sanitizing-three-compartment-sink"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-dish-pit-sanitizer-ran-dry-near-miss.html"
+to = "/blog-dish-pit-sanitizer-ran-dry-near-miss"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-handwashing-personal-hygiene-basics.html"
+to = "/blog-handwashing-personal-hygiene-basics"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-allergen-management-big-nine.html"
+to = "/blog-allergen-management-big-nine"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-banquet-buffet-hot-holding-failure.html"
+to = "/blog-banquet-buffet-hot-holding-failure"
+status = 301
+force = true
+
+[[redirects]]
+from = "/blog-cross-contamination-raw-ready-to-eat.html"
+to = "/blog-cross-contamination-raw-ready-to-eat"
+status = 301
+force = true
