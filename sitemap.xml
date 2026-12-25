@@ -91,6 +91,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://foodsafeiq.com/states-tennessee</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://foodsafeiq.com/solutions-senior-living</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://foodsafeiq.com/solutions-k12</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://foodsafeiq.com/blog</loc>
     <lastmod>2026-09-06</lastmod>
     <changefreq>weekly</changefreq>

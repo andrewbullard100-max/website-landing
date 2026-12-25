@@ -125,6 +125,24 @@ status = 301
 force = true
 
 [[redirects]]
+from = "/states-tennessee.html"
+to = "/states-tennessee"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solutions-senior-living.html"
+to = "/solutions-senior-living"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solutions-k12.html"
+to = "/solutions-k12"
+status = 301
+force = true
+
+[[redirects]]
 from = "/blog-cooling-mistake-walk-in-near-miss.html"
 to = "/blog-cooling-mistake-walk-in-near-miss"
 status = 301
